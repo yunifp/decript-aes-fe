@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': 'https://decoded-app-aes.vercel.app/'
+      '/api': 'http://localhost:3000'
     }
   }
 })
